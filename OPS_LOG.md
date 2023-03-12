@@ -10,4 +10,5 @@
 [2023-02-28 02:59 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-03-01 02:15 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-03-12 00:15 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2023-03-12 02:46 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
