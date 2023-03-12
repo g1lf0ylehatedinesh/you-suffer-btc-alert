@@ -9,4 +9,5 @@
 [2023-02-24 23:29 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2023-02-28 02:59 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-03-01 02:15 -0800] refactor: drop external requests dependency, use stdlib urllib
+[2023-03-12 00:15 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
