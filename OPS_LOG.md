@@ -15,4 +15,5 @@
 [2023-03-20 01:31 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-03-20 03:13 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-03-20 03:55 -0800] audio: verify Napalm Death 1.316s trigger latency
+[2023-03-23 03:38 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
