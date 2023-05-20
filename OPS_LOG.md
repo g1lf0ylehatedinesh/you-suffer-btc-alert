@@ -21,4 +21,5 @@
 [2023-05-02 01:01 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2023-05-02 01:54 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-05-02 16:19 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2023-05-19 19:06 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
