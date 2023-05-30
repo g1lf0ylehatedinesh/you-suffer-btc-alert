@@ -24,4 +24,5 @@
 [2023-05-19 19:06 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-05-19 19:22 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-05-30 01:19 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2023-05-30 01:49 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
