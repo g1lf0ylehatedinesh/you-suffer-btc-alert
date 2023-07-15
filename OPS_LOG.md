@@ -29,4 +29,5 @@
 [2023-06-01 16:57 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2023-06-16 22:10 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-06-16 23:40 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2023-07-15 15:29 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
