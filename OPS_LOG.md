@@ -30,4 +30,5 @@
 [2023-06-16 22:10 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-06-16 23:40 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-07-15 15:29 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2023-07-15 21:48 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
