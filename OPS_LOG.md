@@ -31,4 +31,5 @@
 [2023-06-16 23:40 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-07-15 15:29 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-07-15 21:48 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
+[2023-07-25 16:16 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 ```
