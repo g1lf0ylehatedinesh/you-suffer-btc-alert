@@ -42,4 +42,5 @@
 [2023-08-11 22:43 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-08-14 01:59 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-08-14 16:03 -0800] refactor: drop external requests dependency, use stdlib urllib
+[2023-08-23 01:16 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
