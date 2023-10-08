@@ -58,4 +58,5 @@
 [2023-10-07 02:19 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-10-07 14:49 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-10-07 17:16 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
+[2023-10-07 23:08 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
