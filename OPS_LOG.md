@@ -63,4 +63,5 @@
 [2023-10-12 15:57 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-10-12 19:49 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-10-24 01:17 -0800] audio: verify Napalm Death 1.316s trigger latency
+[2023-10-26 14:19 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
