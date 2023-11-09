@@ -69,4 +69,5 @@
 [2023-10-27 20:38 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-10-27 22:07 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-11-08 21:29 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2023-11-08 22:11 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
