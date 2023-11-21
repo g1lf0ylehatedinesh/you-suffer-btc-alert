@@ -70,4 +70,5 @@
 [2023-10-27 22:07 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-11-08 21:29 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-11-08 22:11 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2023-11-21 00:16 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
