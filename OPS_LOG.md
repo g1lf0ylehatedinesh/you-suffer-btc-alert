@@ -74,4 +74,5 @@
 [2023-11-21 03:52 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2023-11-21 17:14 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2023-12-18 03:05 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
+[2023-12-18 19:22 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
