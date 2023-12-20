@@ -76,4 +76,5 @@
 [2023-12-18 03:05 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-12-18 19:22 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-12-18 21:12 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2023-12-20 14:16 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
