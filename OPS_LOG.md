@@ -80,4 +80,5 @@
 [2023-12-20 15:39 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-12-20 22:05 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-12-24 15:38 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2023-12-24 23:54 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
