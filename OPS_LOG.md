@@ -91,4 +91,5 @@
 [2024-01-29 23:13 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2024-02-01 15:03 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-02-01 22:56 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
+[2024-02-06 01:22 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
