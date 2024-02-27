@@ -92,4 +92,5 @@
 [2024-02-01 15:03 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-02-01 22:56 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-02-06 01:22 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2024-02-27 01:46 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
