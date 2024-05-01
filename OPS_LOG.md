@@ -107,4 +107,5 @@
 [2024-04-03 03:07 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2024-04-09 01:29 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2024-05-01 02:13 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
+[2024-05-01 14:53 -0800] audio: verify Napalm Death 1.316s trigger latency
 ```
