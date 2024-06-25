@@ -112,4 +112,5 @@
 [2024-05-12 01:51 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2024-05-12 03:15 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2024-05-15 14:53 -0800] refactor: drop external requests dependency, use stdlib urllib
+[2024-06-25 15:57 -0800] audio: verify Napalm Death 1.316s trigger latency
 ```
