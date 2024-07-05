@@ -113,4 +113,5 @@
 [2024-05-12 03:15 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2024-05-15 14:53 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2024-06-25 15:57 -0800] audio: verify Napalm Death 1.316s trigger latency
+[2024-07-05 03:40 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
