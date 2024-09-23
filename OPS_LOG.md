@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-03-01 02:15 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-03-12 00:15 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-03-12 02:46 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2023-03-12 19:57 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
@@ -121,4 +120,5 @@
 [2024-09-14 22:02 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2024-09-21 23:39 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-09-22 03:15 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
+[2024-09-22 17:10 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
