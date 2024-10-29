@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-04-24 16:02 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-05-02 01:01 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2023-05-02 01:54 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-05-02 16:19 -0800] docs: clarify noise complaint escalation policy (ignore)
@@ -121,4 +120,5 @@
 [2024-10-07 23:44 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2024-10-15 14:26 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-10-15 15:42 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2024-10-28 16:21 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
