@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-05-02 01:54 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-05-02 16:19 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-05-19 19:06 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-05-19 19:22 -0800] fix(daemon): recover gracefully from transient DNS failure
@@ -121,4 +120,5 @@
 [2024-10-15 15:42 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2024-10-28 16:21 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2024-11-14 20:30 -0800] audio: verify Napalm Death 1.316s trigger latency
+[2024-11-16 20:15 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 ```
