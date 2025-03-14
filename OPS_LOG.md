@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-08-31 14:29 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2023-09-04 00:26 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-09-04 01:32 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-09-04 17:54 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
@@ -121,4 +120,5 @@
 [2025-03-04 20:55 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-03-06 02:28 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-03-13 02:09 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
+[2025-03-13 20:23 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 ```
