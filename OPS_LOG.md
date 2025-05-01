@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-10-11 16:35 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-10-12 15:57 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-10-12 19:49 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-10-24 01:17 -0800] audio: verify Napalm Death 1.316s trigger latency
@@ -121,4 +120,5 @@
 [2025-04-19 15:22 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2025-04-19 16:21 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-04-19 22:49 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
+[2025-05-01 01:56 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
