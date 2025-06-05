@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-10-27 17:24 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2023-10-27 20:38 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2023-10-27 22:07 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-11-08 21:29 -0800] fix(daemon): recover gracefully from transient DNS failure
@@ -121,4 +120,5 @@
 [2025-05-26 22:50 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-06-01 20:14 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-06-01 22:05 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2025-06-04 16:55 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
