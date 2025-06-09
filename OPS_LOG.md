@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2023-11-08 21:29 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-11-08 22:11 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2023-11-21 00:16 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2023-11-21 03:52 -0800] audio: verify Napalm Death 1.316s trigger latency
@@ -121,4 +120,5 @@
 [2025-06-04 16:55 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2025-06-04 17:52 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2025-06-09 00:40 -0800] fix(daemon): recover gracefully from transient DNS failure
+[2025-06-09 14:55 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
