@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-03-20 17:29 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2024-03-27 00:31 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2024-04-02 15:05 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-04-02 22:41 -0800] audio: verify Napalm Death 1.316s trigger latency
@@ -121,4 +120,5 @@
 [2025-08-18 19:36 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-08-18 21:54 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-08-18 22:01 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2025-08-20 02:04 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
