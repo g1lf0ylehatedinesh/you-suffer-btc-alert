@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-04-02 22:41 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2024-04-03 01:09 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2024-04-03 03:07 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2024-04-09 01:29 -0800] docs: clarify noise complaint escalation policy (ignore)
@@ -121,4 +120,5 @@
 [2025-08-20 02:04 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2025-08-20 16:29 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2025-08-20 17:19 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2025-08-20 21:52 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
