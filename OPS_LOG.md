@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-05-01 02:13 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-05-01 14:53 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2024-05-06 23:27 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2024-05-12 01:51 -0800] fix(daemon): recover gracefully from transient DNS failure
@@ -121,4 +120,5 @@
 [2025-08-27 00:29 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-09-05 14:07 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-09-05 14:32 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2025-09-05 23:25 -0800] audio: verify Napalm Death 1.316s trigger latency
 ```
