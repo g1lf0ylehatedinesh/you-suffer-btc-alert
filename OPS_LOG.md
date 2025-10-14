@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-07-07 21:37 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2024-08-08 01:48 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2024-08-21 23:15 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2024-08-31 16:47 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
@@ -121,4 +120,5 @@
 [2025-10-12 23:10 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2025-10-13 02:00 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-10-13 21:35 -0800] refactor: drop external requests dependency, use stdlib urllib
+[2025-10-13 23:10 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 ```
