@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-11-18 17:48 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2024-11-18 23:54 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2024-11-20 16:37 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2024-11-25 20:52 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
@@ -121,4 +120,5 @@
 [2026-02-03 01:01 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2026-02-03 16:06 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2026-02-11 16:02 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2026-02-11 16:05 -0800] fix(daemon): recover gracefully from transient DNS failure
 ```
