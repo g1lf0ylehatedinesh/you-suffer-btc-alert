@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2024-12-22 22:39 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2025-01-08 16:23 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2025-02-04 03:20 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-02-04 21:23 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
@@ -121,4 +120,5 @@
 [2026-03-20 17:33 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2026-03-30 00:59 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2026-03-30 20:10 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
+[2026-04-10 02:31 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
