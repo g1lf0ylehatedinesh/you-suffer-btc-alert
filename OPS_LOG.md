@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-15 23:26 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2025-02-20 15:38 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-02-20 21:09 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-02-25 17:42 -0800] docs: clarify noise complaint escalation policy (ignore)
@@ -121,4 +120,5 @@
 [2026-04-20 02:58 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2026-04-20 15:17 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2026-04-20 23:24 -0800] refactor: drop external requests dependency, use stdlib urllib
+[2026-05-01 23:44 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 ```
