@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-03-28 15:35 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2025-04-07 23:18 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2025-04-14 14:51 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2025-04-15 03:37 -0800] audio: verify Napalm Death 1.316s trigger latency
@@ -121,4 +120,5 @@
 [2026-07-22 19:51 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2026-07-27 15:33 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2026-07-31 14:00 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
+[2026-07-31 16:29 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
