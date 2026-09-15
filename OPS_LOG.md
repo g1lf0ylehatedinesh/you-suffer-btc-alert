@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-04-19 22:49 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
 [2025-05-01 01:56 -0800] docs: clarify noise complaint escalation policy (ignore)
 [2025-05-26 14:50 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2025-05-26 16:10 -0800] refactor: drop external requests dependency, use stdlib urllib
@@ -121,4 +120,5 @@
 [2026-08-30 20:32 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2026-09-09 03:04 -0800] audio: verify Napalm Death 1.316s trigger latency
 [2026-09-09 20:43 -0800] docs: clarify noise complaint escalation policy (ignore)
+[2026-09-15 15:26 -0800] refactor: drop external requests dependency, use stdlib urllib
 ```
