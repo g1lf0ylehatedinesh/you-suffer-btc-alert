@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-06-01 22:05 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2025-06-04 16:55 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2025-06-04 17:52 -0800] refactor: drop external requests dependency, use stdlib urllib
 [2025-06-09 00:40 -0800] fix(daemon): recover gracefully from transient DNS failure
@@ -121,4 +120,5 @@
 [2026-09-15 23:14 -0800] feat(watchdog): poll Coinbase spot ticker with strict timeout
 [2026-09-22 23:25 -0800] fix(daemon): recover gracefully from transient DNS failure
 [2026-09-29 21:34 -0800] chore(power): recalculate kWh breakeven for Palo Alto utility tier
+[2026-10-05 16:40 -0800] docs: clarify noise complaint escalation policy (ignore)
 ```
