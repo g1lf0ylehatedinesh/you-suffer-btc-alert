@@ -1,0 +1,8 @@
+name: BTC Watchdog Syntax Check
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m py_compile btc_watchdog.py && python3 btc_watchdog.py --help
